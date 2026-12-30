@@ -1,6 +1,6 @@
 # Lab 1 - Introduction to Matlab
 
-**_Peter Cheung, V2.0, 11 January 2027_**
+***Peter Cheung, V2.0, 12January 2027***
 
 In this lab you will learn the MATLAB that you need for all the other labs.  In Part A you practise the basics on two images.  In Part B you use them to rotate an image.
 
